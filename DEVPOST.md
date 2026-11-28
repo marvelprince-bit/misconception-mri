@@ -35,7 +35,7 @@
 
 ## 2. What did your team build or improve during the hackathon?
 
-This is a new project, built entirely during the event: every commit in the repository is dated 23 to 25 November 2026. On day one, a starter engine was set up (13 wrong rules and a first diagnosis loop, DEVLOG rows 1 to 2); everything else was built on top of it during the event:
+This is a new project, built entirely during the event: every commit in the repository is dated between 23 and 28 November 2026, inside the event window. On day one, a starter engine was set up (13 wrong rules and a first diagnosis loop, DEVLOG rows 1 to 2); everything else was built on top of it during the event:
 
 - **24 executable wrong rules across 5 topics** (negative numbers; adding, subtracting, multiplying and dividing fractions and mixed numbers), each a Python function that answers every question, matched to published misconceptions (MaE dataset).
 - **The diagnosis engine:** questions chosen where rules disagree, predictions written before answers, careful re-tests ("one miss is not proof"), no all-clear until every kind of question is tested, and "no diagnosis" when it cannot tell.
