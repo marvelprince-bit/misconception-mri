@@ -41,7 +41,7 @@ This is a new project, built entirely during the event: every commit in the repo
 - **The diagnosis engine:** questions chosen where rules disagree, predictions written before answers, careful re-tests ("one miss is not proof"), no all-clear until every kind of question is tested, and "no diagnosis" when it cannot tell.
 - **The AI rule-writer with five safeguards** (question 3).
 - **A web interface** with three ready cases and a "Be the student" mode.
-- **An evaluation suite:** 93 automated tests, an external answer key (MaE), four sets of rules held back from development, stand-in AIs that cheat or fail, ten live Claude runs, and an exact replay of live runs without an API key.
+- **An evaluation suite:** 90 automated tests, an external answer key (MaE), four sets of rules held back from development, stand-in AIs that cheat or fail, ten live Claude runs, and an exact replay of live runs without an API key.
 
 ---
 
@@ -58,7 +58,7 @@ This is a new project, built entirely during the event: every commit in the repo
 | Design choice | Problem it solves | Evidence it works |
 |---|---|---|
 | The rule must be **runnable code**, not a description | A label cannot be tested; code can predict answers | Admitted rules are checked against all 4,558 subtraction questions, not a sample |
-| **Hidden answers:** some wrong answers are never shown to Claude; its rule must predict them | An AI could memorise the answers it is shown | A stand-in AI that memorises answers was admitted **0 times in 480 sessions** (and 0 of 240 on never-seen rules); with this check switched off, it was admitted 94% of the time |
+| **Hidden answers:** some wrong answers are never shown to Claude; its rule must predict them | An AI could memorise the answers it is shown | A stand-in AI that memorises answers was admitted **0 times in 480 sessions** (and 0 of 240 on never-seen rules); with this check switched off, it was admitted in 99.4% of sessions (94.2% on never-seen rules) |
 | **Sandbox:** one function, plain arithmetic only, no imports, loops or file access | AI-written code runs on the teacher's machine | Unsafe code is rejected before it runs (`tests/`) |
 | **Rival and coverage checks:** the tool makes small edits of Claude's code and must rule them all out; every branch of the code must be tried on a real answer | In live runs 3 and 8, Claude wrote rules that fitted every answer shown but differed in cases never asked | Both traced in the raw logs and fixed; Claude's own near-miss rules are **never named wrong** in simulation |
 | **Revision and repair:** if Claude's rule fails, it gets one revision, and the tool tries small edits of it, each re-tested on new questions | Claude is often one condition away from the right rule | Live run 6 (22/24) became runs 9 and 10 (24/24) |

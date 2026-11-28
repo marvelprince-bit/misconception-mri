@@ -6,7 +6,7 @@ Built for the Global AI Builder's Challenge (Devpost, November 21 to 28, 2026).
 
 Topics: adding and subtracting negative numbers; adding, subtracting (including mixed numbers), multiplying and dividing fractions.
 
-**Status, 25 Nov 2026:** engine, AI rule-writer (ten live Claude runs; the final design scored 24/24 with 0 wrong in both of its runs), web interface, 93 unit tests and five evaluations work. Not yet done: any use by real students. Every number below comes from simulated students or from the published MaE examples. The Devpost description is in [`DEVPOST.md`](DEVPOST.md).
+**Status, 25 Nov 2026:** engine, AI rule-writer (ten live Claude runs; the final design scored 24/24 with 0 wrong in both of its runs), web interface, 90 unit tests and five evaluations work. Not yet done: any use by real students. Every number below comes from simulated students or from the published MaE examples. The Devpost description is in [`DEVPOST.md`](DEVPOST.md).
 
 ## The problem
 
@@ -156,7 +156,7 @@ The interface runs the same engine as the tests (`mri/scan.py` only records what
 Python 3.10 or newer. Nothing to install.
 
 ```bash
-python -m unittest discover -s tests              # 93 tests
+python -m unittest discover -s tests              # 90 tests
 python scripts/demo.py --list                     # every rule the tool knows
 python scripts/demo.py --student sub_smaller_from_larger
 python scripts/demo.py --student div_across_drop_remainder
